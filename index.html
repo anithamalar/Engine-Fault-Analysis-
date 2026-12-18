@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Engine Factory Avadi| Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <!-- LEFT SIDE -->
+        <section class="welcome-section">
+
+            <div class="brand">
+                <div class="brand-icon">⚙</div>
+                <span>Engine Factory <span class="brand-light">Avadi (EFA) </span></span>
+            </div>
+
+            <div class="welcome-content">
+
+                <span class="tag">ENGINE MAINTENANCE SYSTEM</span>
+
+                <h1>ENGINE FAULT ANALYSIS</h1>
+
+                <p>
+                    This project report presents an educational concept for an Engine Fault Analysis and Preventive Maintenance Management System using Artificial Intelligence and Machine Learning (AI/ML). 
+                </p>
+
+                <div class="feature-list">
+
+                    <div class="feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Engine Fault Analysis</span>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Preventive Maintenance</span>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Management System</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="welcome-footer">
+                ENGINE FAULT ANALYSIS & PREVENTIVE MAINTENANCE
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE -->
+        <section class="form-section">
+
+            <div class="login-card">
+
+                <div class="mobile-brand">⚙ Engine Factory Avadi </div>
+
+                <div class="login-heading">
+                    <span class="small-title">WELCOME BACK</span>
+                    <h2>Sign In</h2>
+                    <p>Enter your credentials to access your account.</p>
+                </div>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+
+                        <label for="username">Username / Email</label>
+
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="Enter your username or email"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="password">Password</label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button type="button"
+                                id="togglePassword"
+                                class="toggle-btn"
+                                aria-label="Show password">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-options">
+
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="#" id="forgotPassword">
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+
+                    <button type="submit" class="login-btn">
+                        Sign In <span>→</span>
+                    </button>
+
+                    <p id="message" class="message" role="status"></p>
+
+                </form>
+
+                <div class="security-note">
+                    <span>🔒</span>
+                    Secure access to Engine Factory Avadi
+                </div>
+
+            </div>
+
+            <footer class="form-footer">
+                © 2026 Engine Factory Avadi. All Rights Reserved.
+            </footer>
+
+        </section>
+
+    </main>
+
+    
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
